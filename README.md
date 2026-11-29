@@ -23,6 +23,7 @@ Desenvolvi um agente de IA utilizando n8n e Supabase, capaz de gerenciar produto
 - Inteligência Artificial
 - Prompt Engineering
 
+Link:https://soulcodemartech.app.n8n.cloud/webhook/4b5ac1ed-c3f0-45bb-a0a1-cf60b02c084f/chat
 
 
 
