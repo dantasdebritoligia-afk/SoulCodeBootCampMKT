@@ -50,16 +50,9 @@ Chat → Consulta da sessão → Orquestrador → Validação JavaScript → Atu
 
 #### Link
 
-link chat: [multiagente empresa alfa](https://vefori2581.app.n8n.cloud/webhook/33431baf-1ff3-4b81-b639-689ab67f3ebc/chat)
+Link chat: [multiagente empresa alfa](https://vefori2581.app.n8n.cloud/webhook/33431baf-1ff3-4b81-b639-689ab67f3ebc/chat)
+
+Link do JSON: [Arquivo.JSON](file:///C:/Users/Ligia%20Dantas/Desktop/alan/fluxo_multi_agentes_gemini%20(1).json)
 
 
-
-
-
-
-
-
-
-
-
-
+  
