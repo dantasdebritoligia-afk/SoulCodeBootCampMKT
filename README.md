@@ -17,9 +17,8 @@ Desenvolvi um agente de IA utilizando n8n e Supabase, capaz de gerenciar produto
 #### Tecnologias
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-- Supabase
-- Inteligência Artificial
-- Prompt Engineering
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 Link:https://soulcodemartech.app.n8n.cloud/webhook/4b5ac1ed-c3f0-45bb-a0a1-cf60b02c084f/chat
 
